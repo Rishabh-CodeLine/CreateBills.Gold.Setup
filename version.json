@@ -1,0 +1,25 @@
+{
+  "product": "CreateBills Gold",
+  "version": "1.0.0",
+  "releasedAt": "2027-01-01T00:30:00+05:30",
+  "channel": "stable",
+  "platforms": {
+    "windows": {
+      "installer": "CreateBills Gold Setup 1.0.0.exe",
+      "arch": "x64",
+      "releaseUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest"
+    },
+    "macos": {
+      "installer": "CreateBills Gold-1.0.0-arm64.dmg",
+      "arch": "arm64/x64",
+      "releaseUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest"
+    }
+  },
+  "notes": [
+    "Initial v1.0.0 commercial release of CreateBills Gold",
+    "Offline-first SQLite WAL database with cloud-sync-ready 6-column schema",
+    "Jewellery POS (3% GST, BIS HUID, Old Gold URD, Split Payments, Dynamic UPI QR)",
+    "Tagged Stock, GoldGallery Visual Catalogue, Dual-Balance Party Ledgers + Bhav Katna",
+    "Karigar Desk, Girvi Register, Gold Kitty (11+1), Bridal Orders (Rate Lock), Repair Desk, Daybook & GSTR-1/3B Exports"
+  ]
+}
