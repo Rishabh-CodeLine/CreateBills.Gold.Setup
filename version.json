@@ -2,30 +2,52 @@
   "product": "CreateBills Gold",
   "version": "1.0.0",
   "tag": "v1.0.0",
-  "releasedAt": "2026-12-31T18:58:26.216Z",
-  "channel": "stable",
-  "releasesPageUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
+  "releaseDate": "2026-12-31T21:05:04.275Z",
+  "releasesUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
   "platforms": {
     "windows": {
       "fileName": "CreateBills-Gold-Setup-1.0.0.exe",
       "arch": "x64",
-      "sizeBytes": 103655825,
-      "sizeLabel": "98.85 MB",
-      "sha512": "FbLZGbzFLxInq9kIT/HdVIUkln1mLHGCPh/u3OjCgM77dOMlUkCm2y64vfA+8wfiJPwDZEzxSAf7DlomJ3w93g==",
-      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-Setup-1.0.0.exe"
+      "installer": "nsis",
+      "sizeBytes": 103658405,
+      "sizeLabel": "98.86 MB",
+      "sha512": "KIcEQff5SSN9Ud5yAe1xfdhrvBiPztWYpm6Hdo3ZikhJ7gkDAm75MLK1Y6+6+StiF6KjiTrFL2OQl/hG+wK9Vg==",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-Setup-1.0.0.exe",
+      "blockmapUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-Setup-1.0.0.exe.blockmap",
+      "available": true
     },
-    "macos": {
+    "windowsPortable": {
+      "fileName": "CreateBills-Gold-1.0.0.exe",
+      "arch": "x64",
+      "installer": "portable",
+      "sizeBytes": 91804132,
+      "sizeLabel": "87.55 MB",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-1.0.0.exe",
+      "available": true
+    },
+    "macArm64": {
       "fileName": "CreateBills-Gold-1.0.0-arm64.dmg",
-      "arch": "arm64/x64",
-      "status": "coming_soon",
-      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest"
+      "arch": "arm64",
+      "installer": "dmg",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
+      "available": false,
+      "note": "Built via macOS GitHub Actions runner (.github/workflows/release.yml)"
+    },
+    "macX64": {
+      "fileName": "CreateBills-Gold-1.0.0-x64.dmg",
+      "arch": "x64",
+      "installer": "dmg",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
+      "available": false,
+      "note": "Built via macOS GitHub Actions runner (.github/workflows/release.yml)"
+    },
+    "linux": {
+      "fileName": "CreateBills-Gold-1.0.0-x64.AppImage",
+      "arch": "x64",
+      "installer": "AppImage",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
+      "available": false,
+      "note": "Built via Linux GitHub Actions runner (.github/workflows/release.yml)"
     }
-  },
-  "notes": [
-    "Initial v1.0.0 commercial release of CreateBills Gold for Windows 10/11 (x64)",
-    "Offline-first SQLite WAL database with cloud-sync-ready 6-column schema",
-    "Jewellery POS (3% GST, BIS HUID, Old Gold URD, Split Payments, Dynamic UPI QR)",
-    "Tagged Stock, GoldGallery Visual Catalogue + Customer Tablet Mode, Dual-Balance Ledgers + Bhav Katna",
-    "Karigar Desk, Girvi Register, Gold Kitty (11+1), Bridal Orders (Rate Lock), Repair Desk, Daybook & GSTR-1/3B Exports"
-  ]
+  }
 }

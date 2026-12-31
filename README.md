@@ -1,22 +1,17 @@
-# CreateBills Gold — Releases & Auto-Update Distribution (`v1.0.0`)
+# CreateBills Gold — Official Desktop Releases & Auto-Updater Channel
 
-Public distribution repository powering automatic updates (`electron-updater`) and official Windows / macOS installers for **CreateBills Gold** (`gold.createbills.com`).
+Official public release repository for **CreateBills Gold** (`https://gold.createbills.com/`).  
+This repository hosts the Windows, macOS, and Linux desktop installers as well as `latest.yml` and `version.json` for the built-in `electron-updater` auto-update engine.
 
-## Latest Release
-- **Version:** `v1.0.0`
-- **Download Page:** [GitHub Releases (Latest)](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest)
+## Latest Release: `v1.0.0`
 
-## How Auto-Updates Work
-`CreateBills Gold` Desktop is configured with `electron-updater` pointing directly to this repository (`Rishabh-CodeLine/CreateBills.Gold.Setup`).
+| Platform | Edition | File | Size | Download |
+| :--- | :--- | :--- | :--- | :--- |
+| **Windows 10 / 11 (x64)** | Setup Installer (NSIS · Recommended) | `CreateBills-Gold-Setup-1.0.0.exe` | 98.86 MB | [Download .exe](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-Setup-1.0.0.exe) |
+| **Windows 10 / 11 (x64)** | Portable Edition (USB Ready) | `CreateBills-Gold-1.0.0.exe` | 87.55 MB | [Download Portable .exe](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.0.0/CreateBills-Gold-1.0.0.exe) |
+| **macOS 12+ (Apple Silicon)** | DMG Installer (M1–M4) | `CreateBills-Gold-1.0.0-arm64.dmg` | CI Runner | [View Releases](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest) |
+| **macOS 12+ (Intel x64)** | DMG Installer | `CreateBills-Gold-1.0.0-x64.dmg` | CI Runner | [View Releases](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest) |
+| **Linux (x64)** | AppImage | `CreateBills-Gold-1.0.0-x64.AppImage` | CI Runner | [View Releases](https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest) |
 
-To publish a new version (`v1.0.0` or future updates):
-1. Create a Release tag (e.g. `v1.0.0`) on this repository, or run:
-   ```cmd
-   set GH_TOKEN=YOUR_GITHUB_PAT
-   npm run dist:win --workspace=@createbills-gold/desktop -- --publish always
-   ```
-2. Attach these generated files from `apps/desktop/release/`:
-   - `CreateBills Gold Setup 1.0.0.exe`
-   - `CreateBills Gold Setup 1.0.0.exe.blockmap`
-   - `latest.yml`
-3. For macOS builds (`npm run dist:mac` on a Mac), attach the `.dmg`, `.zip`, `.blockmap`, and `latest-mac.yml` to the same release.
+## Multi-Platform Publishing
+- Push a `v*` tag (or trigger `.github/workflows/release.yml`) in `CreateBills.Gold` with a `SETUP_REPO_TOKEN` secret to automatically build and publish Windows, macOS (Apple Silicon + Intel), and Linux builds directly to this repository.
