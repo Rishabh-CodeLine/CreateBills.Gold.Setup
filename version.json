@@ -1,32 +1,32 @@
 {
   "product": "CreateBills Gold",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
-  "releaseDate": "2026-12-31T21:18:22.894Z",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
+  "releaseDate": "2026-12-31T21:25:11.626Z",
   "releasesUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
   "platforms": {
     "windows": {
-      "fileName": "CreateBills-Gold-Setup-1.1.0.exe",
+      "fileName": "CreateBills-Gold-Setup-1.1.1.exe",
       "arch": "x64",
       "installer": "nsis",
-      "sizeBytes": 103663907,
+      "sizeBytes": 103659757,
       "sizeLabel": "98.86 MB",
-      "sha512": "Q10Z62X/OgSBczlneghTHAzwkqjvz2rRqMVNuNvt/u7EowGyAUJOAyrk/lGMgB9iP910lS7/KnCuKXx9ryAqDQ==",
-      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.0/CreateBills-Gold-Setup-1.1.0.exe",
-      "blockmapUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.0/CreateBills-Gold-Setup-1.1.0.exe.blockmap",
+      "sha512": "IuSDYZUM5fdq72OxpRej65JL+nc1N8rlKYhWVLgtdIA7twgFPQ/3w+ZUisLzLptqtEudxAslgbSYeWlSz+DlCg==",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.1/CreateBills-Gold-Setup-1.1.1.exe",
+      "blockmapUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.1/CreateBills-Gold-Setup-1.1.1.exe.blockmap",
       "available": true
     },
     "windowsPortable": {
-      "fileName": "CreateBills-Gold-1.1.0.exe",
+      "fileName": "CreateBills-Gold-1.1.1.exe",
       "arch": "x64",
       "installer": "portable",
-      "sizeBytes": 91814668,
-      "sizeLabel": "87.56 MB",
-      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.0/CreateBills-Gold-1.1.0.exe",
+      "sizeBytes": 91824542,
+      "sizeLabel": "87.57 MB",
+      "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/download/v1.1.1/CreateBills-Gold-1.1.1.exe",
       "available": true
     },
     "macArm64": {
-      "fileName": "CreateBills-Gold-1.1.0-arm64.dmg",
+      "fileName": "CreateBills-Gold-1.1.1-arm64.dmg",
       "arch": "arm64",
       "installer": "dmg",
       "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
@@ -34,7 +34,7 @@
       "note": "Built via macOS GitHub Actions runner (.github/workflows/release.yml)"
     },
     "macX64": {
-      "fileName": "CreateBills-Gold-1.1.0-x64.dmg",
+      "fileName": "CreateBills-Gold-1.1.1-x64.dmg",
       "arch": "x64",
       "installer": "dmg",
       "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",
@@ -42,7 +42,7 @@
       "note": "Built via macOS GitHub Actions runner (.github/workflows/release.yml)"
     },
     "linux": {
-      "fileName": "CreateBills-Gold-1.1.0-x64.AppImage",
+      "fileName": "CreateBills-Gold-1.1.1-x64.AppImage",
       "arch": "x64",
       "installer": "AppImage",
       "downloadUrl": "https://github.com/Rishabh-CodeLine/CreateBills.Gold.Setup/releases/latest",

@@ -1,8 +1,8 @@
-version: 1.1.0
+version: 1.1.1
 files:
-  - url: CreateBills-Gold-Setup-1.1.0.exe
-    sha512: Q10Z62X/OgSBczlneghTHAzwkqjvz2rRqMVNuNvt/u7EowGyAUJOAyrk/lGMgB9iP910lS7/KnCuKXx9ryAqDQ==
-    size: 103663907
-path: CreateBills-Gold-Setup-1.1.0.exe
-sha512: Q10Z62X/OgSBczlneghTHAzwkqjvz2rRqMVNuNvt/u7EowGyAUJOAyrk/lGMgB9iP910lS7/KnCuKXx9ryAqDQ==
-releaseDate: '2026-12-31T21:18:22.894Z'
+  - url: CreateBills-Gold-Setup-1.1.1.exe
+    sha512: IuSDYZUM5fdq72OxpRej65JL+nc1N8rlKYhWVLgtdIA7twgFPQ/3w+ZUisLzLptqtEudxAslgbSYeWlSz+DlCg==
+    size: 103659757
+path: CreateBills-Gold-Setup-1.1.1.exe
+sha512: IuSDYZUM5fdq72OxpRej65JL+nc1N8rlKYhWVLgtdIA7twgFPQ/3w+ZUisLzLptqtEudxAslgbSYeWlSz+DlCg==
+releaseDate: '2026-12-31T21:25:11.626Z'
